@@ -22,14 +22,13 @@
 | Szybkie          | NIE        | NIE               | TAK    | TAK                 | TAK               | NIE          | TAK                | O(n*logn) |
 
 
-# 1. Sortowanie bąbelkowe
+# 1. Sortowanie bąbelkowe [(źródło)](http://www.algorytm.edu.pl/algorytmy-maturalne/sortowanie-babelkowe.html)
+
 | Stabilność | Dodatkowa tablica | Insitu | Zależność od danych | Metoda porównania | Czas liniowy | Dzieli i zwyciężaj | Złożoność |
 |------------|-------------------|--------|---------------------|-------------------|--------------|--------------------|-----------|
 | TAK        | NIE               | TAK    | NIE                 | TAK               | NIE          | NIE                | O(n<sup>2</sup>)    |
 
 ### Opis:
-
-[Źródło](http://www.algorytm.edu.pl/algorytmy-maturalne/sortowanie-babelkowe.html)
 
 Metoda sortowania polegająca na porównaniu dwóch sąsiadujących ze sobą elementów, jeżeli pierwszy element jest większy od drugiego to są one zamieniane  miejscami. Kiedy pętla dojdzie do końca tablicy to operacja jest powtarzana znowu, tym razem do elementu o indexie o jeden mniejszym niż poprzedni. Pętla wykonuję się do momentu aż drugi iterator nie dojdzie do końca tablicy. 
 
@@ -45,14 +44,12 @@ def bSort(tab):
     return tab
 
 ```
-# 2. Sortowanie przez wybór
+# 2. Sortowanie przez wybór [(źródło)](http://www.algorytm.edu.pl/algorytmy-maturalne/sortowanie-przez-selekcje-wybieranie.html)
 
 | Stabilność | Dodatkowa tablica | Insitu | Zależność od danych | Metoda porównania | Czas liniowy | Dzieli i zwyciężaj | Złożoność |
 |------------|-------------------|--------|---------------------|-------------------|--------------|--------------------|-----------|
 | NIE        | NIE               | TAK    | TAK                 | NIE               | NIE          | NIE                | O(n<sup>2</sup>)    |
 ### Opis: 
-
-[Źródło](http://www.algorytm.edu.pl/algorytmy-maturalne/sortowanie-przez-selekcje-wybieranie.html)
 
 Metoda sortowania polegająca na znalezieniu najmniejszego elementu w zbiorze i podstawieniu go na pozycję pierwszą. Następnie znowu szukany jest najmniejszy element (z pominięciem wcześniej już znalezionych) i podstawiany jest na kolejną pozycję. Operacja jest powtarzana do przedostatniego elementu tablicy
 
