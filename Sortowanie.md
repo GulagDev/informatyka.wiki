@@ -10,6 +10,7 @@
 
 # 0. Podsumowanie
 ## Podsumowanie właściwości metod sortowania: 
+**_Ta tabela jest źle zrobiona xd Jeśli ktoś ma dobrze zrobioną to niech ją edytuje_**
 | Metoda           | Stabilność | Dodatkowa tablica | Insitu | Zależność od danych | Metoda porównania | Czas liniowy | Dzieli i zwyciężaj | Złożoność |
 |------------------|------------|-------------------|--------|---------------------|-------------------|--------------|--------------------|-----------|
 | Bąbelkowe        | TAK        | NIE               | TAK    | NIE                 | TAK               | NIE          | NIE                | O(n<sup>2</sup>)    |
@@ -28,7 +29,7 @@
 
 ### Opis:
 
-Metoda sortowania polegająca na porównaniu dwóch sąsiadujących ze sobą elementów, jeżeli pierwszy element jest większy od drugiego to są one zamieniane  miejscami. Kiedy pętla dojdzie do końca tablicy to operacja jest powtarzana znowu, tym razem do elementu o indexie o jeden mniejszym niż poprzedni. Pętla wykonuję się do momentu aż drugi iterator nie dojdzie do końca tablicy. Algorytm nie jest skuteczny w przypadku większych zbiorów danych
+Metoda sortowania polegająca na porównaniu dwóch sąsiadujących ze sobą elementów, jeżeli pierwszy element jest większy od drugiego to są one zamieniane  miejscami. Kiedy pętla dojdzie do końca tablicy to operacja jest powtarzana znowu, tym razem do elementu o indexie o jeden mniejszym niż poprzedni. Pętla wykonuję się do momentu aż drugi iterator nie dojdzie do końca tablicy. 
 
 ### Kod:
 
@@ -39,6 +40,27 @@ def bSort(tab):
         for j in range(1, len(tab) - i):
             if tab[j - 1] > tab[j]:
                 tab[j - 1], tab[j] = tab[j], tab[j - 1]
+    return tab
+
+```
+# 2. Sortowanie przez wybór
+| Stabilność | Dodatkowa tablica | Insitu | Zależność od danych | Metoda porównania | Czas liniowy | Dzieli i zwyciężaj | Złożoność |
+|------------|-------------------|--------|---------------------|-------------------|--------------|--------------------|-----------|
+| NIE        | NIE               | TAK    | TAK                 | NIE               | NIE          | NIE                | O(n<sup>2</sup>)    |
+### Opis: 
+
+Metoda sortowania polegająca na znalezieniu najmniejszego elementu w zbiorze i podstawieniu go na pozycję pierwszą. Następnie znowu szukany jest najmniejszy element (z pominięciem wcześniej już znalezionych) i podstawiany jest na kolejną pozycję. Operacja jest powtarzana do przedostatniego elementu tablicy
+
+#Kod: 
+```python
+
+def wSort(tab):
+    for i in range(0, len(tab) - 1):
+        minIndex = i
+        for j in range(i, len(tab)):
+            if tab[j] < tab[minIndex]:
+                minIndex = j
+        tab[i], tab[minIndex] = tab[minIndex], tab[i]
     return tab
 
 ```
