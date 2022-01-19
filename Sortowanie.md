@@ -14,7 +14,7 @@
 | Metoda           | Stabilność | Dodatkowa tablica | Insitu | Zależność od danych | Metoda porównania | Czas liniowy | Dzieli i zwyciężaj | Złożoność |
 |------------------|------------|-------------------|--------|---------------------|-------------------|--------------|--------------------|-----------|
 | Bąbelkowe        | TAK        | NIE               | TAK    | NIE                 | TAK               | NIE          | NIE                | O(n<sup>2</sup>)    |
-| Przez wybór      | NIE        | NIE               | TAK    | TAK                 | NIE               | NIE          | NIE                | O(n<sup>2</sup>)    |
+| Przez wybór      | NIE        | NIE               | TAK    | TAK                 | TAK               | NIE          | NIE                | O(n<sup>2</sup>)    |
 | Przez wstawianie | TAK        | NIE               | TAK    | TAK                 | TAK               | NIE          | NIE                | O(n<sup>2</sup>)    |
 | Przez zliczanie  | TAK        | TAK               | TAK    | TAK                 | NIE               | TAK          | NIE                | O(m+n)    |
 | Pozycyjne        | TAK        | NIE               | NIE    | ???                 | NIE               | TAK          | TAK                | O(n*logn) |
