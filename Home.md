@@ -1,3 +1,3 @@
-# Strona głowna
-### "Rozdziały"
+# SKARBNICA WIEDZY DO MATURY ROZSZERZONEJ Z INFORMATYKI
+## "Rozdziały"
 1. [Sortowanie](/GulagDev/informatyka/wiki/sortowanie)
