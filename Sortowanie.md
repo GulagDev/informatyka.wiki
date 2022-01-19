@@ -51,7 +51,10 @@ def bSort(tab):
 
 Metoda sortowania polegająca na znalezieniu najmniejszego elementu w zbiorze i podstawieniu go na pozycję pierwszą. Następnie znowu szukany jest najmniejszy element (z pominięciem wcześniej już znalezionych) i podstawiany jest na kolejną pozycję. Operacja jest powtarzana do przedostatniego elementu tablicy
 
-#Kod: 
+# Kod: 
+
+Przykładowy kod sortujący tablicę metodą przez wybór (Python):
+
 ```python
 
 def wSort(tab):
