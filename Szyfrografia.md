@@ -17,7 +17,9 @@ def encrypt(text, key):
     return enrypted
 ```
 Jednakże _Szyfr Cezara_ jest bardzo łatwo złamać metodą _brute force_ poprzez sprawdzenie wszystkich możliwych kluczy których jest **26**
+
 Przykładowy kod do deszyfrowania(Python)
+
 ```python
 alphabet = string.ascii_uppercase
 
